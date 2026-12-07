@@ -79,7 +79,7 @@ p {
 
 h1,
 h2 {
-  font-family: "DM Serif Display", serif;
+  font-family: "Overpass", serif;
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.03em;
@@ -331,7 +331,7 @@ h2 em {
 }
 
 .intro-strip p {
-  font-family: "DM Serif Display", serif;
+  font-family: "Overpass", serif;
   font-size: clamp(1.4rem, 2.2vw, 2.2rem);
   line-height: 1.5;
   color: var(--cream);
@@ -423,7 +423,7 @@ h2 em {
 }
 
 .portfolio-category-heading h3 {
-  font-family: "DM Serif Display", serif;
+  font-family: "Overpass", serif;
   font-size: clamp(1.6rem, 2.4vw, 2.2rem);
   font-weight: 400;
   color: var(--charcoal);
@@ -570,7 +570,7 @@ h2 em {
 }
 
 .service h3 {
-  font-family: "DM Serif Display", serif;
+  font-family: "Overpass", serif;
   font-size: 1.7rem;
   font-weight: 400;
   line-height: 1.3;
