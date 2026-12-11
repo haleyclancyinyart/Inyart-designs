@@ -737,25 +737,29 @@ h2 em {
   border: none;
 }
 
+
 /* =================================
-   CENTERED WRAPPED HERO
+   CENTERED HERO WITH CURVED TEXT
 ================================= */
 
-.hero-wrapped {
+.hero.hero-wrapped {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  text-align: center;
-  padding: 65px 24px 85px;
+  width: 100%;
   min-height: auto;
-  gap: 24px;
+  padding: 55px 24px 80px;
+  gap: 25px;
+  text-align: center;
+  overflow: hidden;
 }
 
 .hero-emblem {
   position: relative;
-  width: min(100%, 580px);
+  width: min(100%, 500px);
   aspect-ratio: 1 / 1;
+  flex-shrink: 0;
   margin: 0 auto;
 }
 
@@ -769,72 +773,69 @@ h2 em {
 
 .hero-top-arc,
 .hero-bottom-arc {
-  font-family: "Caveat", cursive;
-  fill: var(--terracotta);
-  font-size: 25px;
-  font-weight: 600;
+  font-family: "DM Sans", sans-serif;
+  fill: var(--charcoal);
+  font-size: 22px;
+  font-weight: 500;
   letter-spacing: 1px;
 }
 
 .hero-bottom-arc {
-  font-size: 27px;
+  font-size: 23px;
 }
 
 .hero-logo {
   position: absolute;
-  width: 76%;
-  height: 76%;
-  top: 12%;
-  left: 12%;
+  width: 65%;
+  height: 65%;
+  top: 17.5%;
+  left: 17.5%;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .hero-logo img {
-  display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
 
 .hero-wrapped .hero-content {
-  max-width: 580px;
-  width: 100%;
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  text-align: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 550px;
   gap: 20px;
+  text-align: center;
 }
 
 .hero-wrapped .hero-description {
   max-width: 500px;
   margin: 0;
   text-align: center;
+  font-size: 1rem;
 }
 
-/* MOBILE */
 @media (max-width: 600px) {
-  .hero-wrapped {
-    padding: 45px 18px 65px;
-    gap: 16px;
+  .hero.hero-wrapped {
+    padding: 40px 18px 60px;
+    gap: 20px;
   }
 
   .hero-emblem {
-    width: min(100%, 420px);
+    width: min(100%, 400px);
   }
 
   .hero-top-arc {
-    font-size: 27px;
+    font-size: 23px;
   }
 
   .hero-bottom-arc {
-    font-size: 29px;
-  }
-
-  .hero-wrapped .hero-content {
-    gap: 16px;
+    font-size: 24px;
   }
 }
 
