@@ -40,34 +40,57 @@
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="hero-content">
 
-        <div class="script">Independent Design Studio · Belleville, IL</div>
+<!-- HERO -->
+<section class="hero hero-wrapped" id="home">
 
-        <h1> 
+  <div class="hero-emblem">
+
+    <svg class="hero-curved-text" viewBox="0 0 600 600"
+         xmlns="http://www.w3.org/2000/svg">
+
+      <defs>
+        <path id="top-curve"
+          d="M 75,300 A 225,225 0 0,1 525,300" />
+
+        <path id="bottom-curve"
+          d="M 75,300 A 225,225 0 0,0 525,300" />
+      </defs>
+
+      <text class="hero-top-arc">
+        <textPath href="#top-curve" startOffset="50%" text-anchor="middle">
+          Independent Design Studio · Belleville, IL
+        </textPath>
+      </text>
+
+      <text class="hero-bottom-arc">
+        <textPath href="#bottom-curve" startOffset="50%" text-anchor="middle">
           Design that feels a little more human
-        </h1>
+        </textPath>
+      </text>
 
-        <p class="hero-description">
-          Graphic design, branding and social media
-          with a creative and personal approach.
-        </p>
+    </svg>
 
-        <a href="#portfolio-category" class="button button-dark">
-          Explore My Work
-        </a>
+    <div class="hero-logo">
+      <img src="images/inyart-logo.png"
+           alt="Inyart Designs hand-drawn potted tree logo">
+    </div>
 
-      </div>
+  </div>
 
-      <div class="hero-art">
-        <div class="organic-shape">
-          <img src="images/inyart-logo.png" alt="Inyart Designs logo featuring a hand-drawn potted tree">
-        </div>
-      </div>
+  <div class="hero-content">
+    <p class="hero-description">
+      Graphic design, branding and social media
+      with a creative and personal approach.
+    </p>
 
-    </section>
+    <a href="#portfolio-category" class="button button-dark">
+      Explore My Work
+    </a>
+  </div>
+
+</section>
+
 
 
 <!-- INTRO STRIP -->
