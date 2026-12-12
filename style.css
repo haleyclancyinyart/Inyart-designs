@@ -759,7 +759,7 @@ h2 em {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("1.png");
+  background-image: url("images/1.png");
   background-repeat: no-repeat;
   background-position: center 45%;
   background-size: min(92vw, 720px) auto;
