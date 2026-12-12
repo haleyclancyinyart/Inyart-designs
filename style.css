@@ -759,12 +759,15 @@ h2 em {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("images/tree.png");
+  background-image: url("images/1.png");
   background-repeat: no-repeat;
-  background-position: center 45%;
-  background-size: min(92vw, 720px) auto;
-  opacity: 0.28;
+  background-position: center 42%;
+  background-size: min(98vw, 940px) auto;
+  opacity: 0.35;
   mix-blend-mode: multiply;
+  filter: contrast(1.08) brightness(1.03);
+  -webkit-mask-image: radial-gradient(circle at center, black 42%, transparent 72%);
+  mask-image: radial-gradient(circle at center, black 42%, transparent 72%);
   pointer-events: none;
   z-index: 0;
 }
