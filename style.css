@@ -763,9 +763,7 @@ h2 em {
   background-repeat: no-repeat;
   background-position: center 42%;
   background-size: min(98vw, 920px) auto;
-  opacity: 0.4;
-  mix-blend-mode: multiply;
-  filter: contrast(1.1) brightness(1.04);
+  opacity: 0.45;
   pointer-events: none;
   z-index: 0;
 }
